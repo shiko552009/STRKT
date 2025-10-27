@@ -1,0 +1,346 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: quicksand;
+}
+/* ======================header==================== */
+#header{
+    background-image: url(images/headerbg.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.nav{
+    height: 70px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    border-radius: 0px 0px 20px 20px;
+    z-index: 5;
+}
+.logo{
+    float: left;
+}
+
+.logo li{
+    list-style-type: none;
+    display: inline-block;
+    padding-top: 25px;
+    padding-left: 20px;
+}
+.logo a h5{
+    color: white;
+    font-size: 30px;
+    padding: 15px 55px;
+
+}
+.nav ul{
+    float: right;
+    padding: 0px 50px;
+}
+.logo a{
+    text-decoration: none;
+    
+}
+.logo li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+/* *:hover{
+    color: aqua;
+} */
+
+.logo li a:hover{
+    color: aqua;
+    background-color: rgb(53, 52, 52);
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.5s;
+    
+}
+
+.clr{
+    clear: both;
+}
+.contant{
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+    
+}
+.contant h1{
+    font-size: 65px;
+    margin-top: 80px;
+}
+.line{
+    align-items: center;
+    background-color: aqua;
+    height: 1px;
+    width: 500px;
+    margin: 10px auto;
+}
+.contant p{
+    font-size: 15px;
+    padding: 20px 0px;
+    letter-spacing: 2px;
+}
+.contant button{
+    padding: 10px 30px;
+    background-color: transparent;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    color: white;
+    letter-spacing: 2px;
+}
+.contant button:hover{
+    background-color: rgba(178, 240, 240, 0.308);
+    transition: 0.5s;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.alpha{
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+/* ======================About========================= */
+#About{
+    background-color: #eee;
+    text-align: center;
+    padding: 50px 0px;
+}
+#About h5{
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+#About p{
+    font-size: 15px;
+    margin: 20px auto;
+    letter-spacing: 1px;
+    color: gray;
+    width: 50%;
+}
+/* ==================Icon=================== */
+
+#Icon .container{
+    width: 100%;
+    text-align: center;
+    margin: 50px auto;
+}
+#Icon .container div{
+    display: inline-block;
+}
+.marku{
+    
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+    position: relative;
+    text-align: center;
+    margin: 0px auto;
+    width: 25%;
+    margin: 0px 20px;
+    height: 200px;
+    padding: 20px 0px;
+    border: #49c solid 1.5px;
+    border-radius: 50% 50% 5% 5%;
+}
+#Icon .container img{
+    width: 75px;
+    margin: 15px;
+    border-radius: 25%;
+    position: absolute;
+    top: -20%;
+    right: 105px;
+    z-index: 4;
+    
+}
+#Icon .container h3{
+    margin: 50px 10px 0px;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+#Icon .container p{
+    color: gray;
+    letter-spacing: 1px;
+    font-size: 12px;
+    margin: 20px 20px;
+    z-index: 4;
+}
+.v-line{
+    width: 1.5px;
+    height: 150px;
+    transform: translateY(25%);
+    margin-top: 20%;
+    background-color: #49c;
+    margin: 0px 20px;
+}
+.marku:hover{
+    background-color: rgba(155, 155, 155, 0.1);
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+/* ==================Gallary=================== */
+
+#Gallary{
+    background-color: #eee;
+    text-align: center;
+}
+#Gallary .container{
+    width: 70%;
+    margin: 50px auto;
+}
+#Gallary h1{
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+#Gallary p{
+    font-size: 12px;
+    margin: 20px auto;
+    letter-spacing: 1px;
+    color: gray;
+    width: 50%;
+}
+#Gallary div{
+    display: inline-block;
+    width: 30%;
+    margin: 5px 5px;
+}
+#Gallary div img{
+    width: 100%;
+    border-radius: 20%;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.6);
+}
+#Gallary div .img-container:hover{
+    transform: scale(0.9);
+    transition: 0.5s;
+}
+
+/* ==================Contact Us=================== */
+#contact-Us{
+    text-align: center;
+    background-image: url(images/contactbg.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+#contact-Us .container{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+#contact-Us h1{
+    color: white;
+    font-size: 30px;
+    letter-spacing: 2px;
+    padding-top: 50px;
+}
+#contact-Us p{
+    font-size: 12px;
+    margin: 20px auto 50px  auto;
+    letter-spacing: 1px;
+    color: gray;
+    width: 50%;
+}
+#contact-Us .form{
+    width: 50%;
+    margin: 0px auto;
+}
+#contact-Us input,textarea{
+    width: 100%;
+    padding: 10px 10px;
+    margin: 5px 0px;
+    background-color: transparent;
+    border: grey solid 1px;
+    border-radius: 10px;
+    resize: none;
+}
+#contact-Us .checkbox{
+    margin: 10px 10px;
+    width: 20px;
+    display: inline;
+}
+.check span{
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 7px;
+    display: inline;
+}
+.send{
+    justify-content: space-between;
+    display: flex;
+}
+#contact-Us button{
+    padding: 10px 40px;
+    background-color: transparent;
+    border: 1px solid aqua;
+    border-radius: 5px;
+    color: white;
+    letter-spacing: 2px;
+}
+#contact-Us button:hover{
+    background-color: rgba(178, 240, 240, 0.308);
+    transition: 0.5s;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.alpha-1{
+    height: 100vh;
+    background-color: rgba(37, 37, 71, 0.8);
+}
+/* ===================Footer=================== */
+.footer{
+    background-color: white
+
+}
+.footer .container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer .cobyright a{
+    text-decoration: none;
+    color: gray;
+    margin: 10px 0px 10px 200px;
+    font-size: 13px;
+}
+/* .app-icon-1{
+    margin-right: 200px;
+}
+.app-icon-1 img{
+    width: 35px;
+    margin: 10px 0px 10px 0px;
+    border-radius: 5px;
+}
+.app-icon-1 img:hover{
+    background-color: rgb(200, 200, 200);
+    transition: 0.5s;
+    border-radius: 10px;
+} */
+.app-icon-2{
+    margin-right: 200px;
+}
+.app-icon-2 img{
+    width: 35px;
+    background-color: rgb(0, 233, 233);
+    margin: 10px 0px 10px 0px;
+    border-radius: 5px;
+}
+.app-icon-2 img:hover{
+    background-color: rgb(0, 200, 200);
+    transition: 0.5s;
+    border-radius: 10px;
+}
+
+
+
+
+
+/* =============responsive============= */
